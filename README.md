@@ -58,6 +58,8 @@ skill 根据正文标题规范化原文文件名，并在原目录保存报告�
 
 如果目标文件已经存在，skill 会停止操作，不覆盖文件，也不自动添加序号。
 
+报告里的公式用 LaTeX 写（行内 `$...$`，独立成行 `$$...$$`），不用 `S^(j)`、`x_S` 这样的纯文本写法。写法规则和常用符号对照见 [`SKILL.md`](SKILL.md) 的“公式”一节。
+
 ### 报告结构
 
 - 基本信息与一句话总结
@@ -114,6 +116,8 @@ The skill normalizes the source filename from its title and writes the report be
 ```
 
 If either destination already exists, the skill stops without overwriting files or adding a numeric suffix.
+
+Formulas in the report are written in LaTeX (inline `$...$`, on their own lines `$$...$$`), never as plain text such as `S^(j)` or `x_S`. The rules and a table of common symbols are in the section "公式" of [`SKILL.md`](SKILL.md).
 
 ### Report Structure
 
