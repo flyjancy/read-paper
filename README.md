@@ -2,8 +2,8 @@
 
 # Read Paper
 
-**深度阅读与分析 PDF/DOCX 论文，并生成中文工程化总结的 Pi skill**<br>
-**A Pi skill for deep analysis of PDF/DOCX papers with Chinese engineering summaries**
+**深度阅读与分析 PDF/DOCX 论文，并生成中文工程化总结的 Agent skill，适用于任意 harness**<br>
+**An Agent skill for deep analysis of PDF/DOCX papers with Chinese engineering summaries, for any harness**
 
 <p>
   <a href="#中文">中文</a> · <a href="#english">English</a>
@@ -33,13 +33,13 @@ Read Paper 用于深度阅读单篇论文或技术文档。它覆盖问题定义
 
 ### 快速开始
 
-克隆到 Pi skills 目录：
+克隆到你的 Agent 的 skills 目录。下面以多个 harness 共用的 `~/.agents/skills/` 为例；你的 Agent 如果读取别的目录（例如 Pi 的 `~/.pi/agent/skills/`），换成那个目录即可：
 
 ```bash
-git clone https://github.com/flyjancy/read-paper.git ~/.pi/agent/skills/read-paper
+git clone https://github.com/flyjancy/read-paper.git ~/.agents/skills/read-paper
 ```
 
-分析 PDF 或 DOCX：
+在你的 Agent 里调用这个 skill，并给出 PDF 或 DOCX 的路径。触发方式随 harness 而异，Pi 里的写法是：
 
 ```text
 /skill:read-paper <pdf或docx路径>
@@ -92,13 +92,13 @@ The skill supports PDF and DOCX input and writes all reports in Chinese. Informa
 
 ### Quick Start
 
-Clone the skill into your Pi skills directory:
+Clone the skill into your agent's skills directory. The example uses `~/.agents/skills/`, which several harnesses share; if your agent reads another directory (Pi, for example, uses `~/.pi/agent/skills/`), clone there instead:
 
 ```bash
-git clone https://github.com/flyjancy/read-paper.git ~/.pi/agent/skills/read-paper
+git clone https://github.com/flyjancy/read-paper.git ~/.agents/skills/read-paper
 ```
 
-Analyze a PDF or DOCX file:
+Invoke the skill in your agent and give it the path of a PDF or DOCX file. How a skill is triggered depends on the harness; in Pi it is:
 
 ```text
 /skill:read-paper <path-to-pdf-or-docx>

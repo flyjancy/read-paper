@@ -1,6 +1,6 @@
 ---
 name: read-paper
-description: "Read and deeply analyze an academic paper or technical document in PDF or DOCX format. Invoke via /skill:read-paper <path>. Produces a structured Chinese Markdown report plus an engineering summary covering bottlenecks, architecture or training methods, and implications for chip architecture and RTL; renames the source by title and saves the report beside it."
+description: "Read and deeply analyze an academic paper or technical document in PDF or DOCX format. Invoke it with the path of the file; it works with any harness that supports Agent Skills (in Pi: /skill:read-paper <path>). Produces a structured Chinese Markdown report plus an engineering summary covering bottlenecks, architecture or training methods, and implications for chip architecture and RTL; renames the source by title and saves the report beside it."
 ---
 
 # Read Paper
@@ -17,9 +17,9 @@ description: "Read and deeply analyze an academic paper or technical document in
 
 三问总结是对原有分析的补充，不替代原有章节。实验数字、消融结果和局限性仍按原模板输出，也可以在三问总结中作为证据或限定条件再次引用。
 
-## 命令
+## 调用
 
-`/skill:read-paper <pdf或docx路径>`
+把 PDF 或 DOCX 的路径交给这个 skill。触发方式随 harness 而异，Pi 里的写法是 `/skill:read-paper <pdf或docx路径>`。
 
 读取 [references/deep-analysis.md](references/deep-analysis.md) 获取输出模板、阅读流程和文件命名规则。
 
